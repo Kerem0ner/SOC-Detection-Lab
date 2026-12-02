@@ -119,7 +119,7 @@ The detection is not restricted to a specific hostname.
 | Severity | Medium |
 | Throttling | Disabled |
 
-![Alert Configuration](evidence/PowershellAlertRule.png)
+![Alert Configuration](evidence/PowersehllAlertRule.png)
 
 ## 8. Detection Validation
 
