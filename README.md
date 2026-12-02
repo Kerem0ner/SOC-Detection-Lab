@@ -1,13 +1,13 @@
+
 # SOC Detection Lab
 
 ## Project Overview
 
-A hands-on cybersecurity lab focused on SOC operations,
-threat hunting, incident response, and detection engineering.
+A hands-on cybersecurity lab focused on SOC operations, threat hunting, incident response, and detection engineering.
 
-This project explores how adversary techniques generate
-security telemetry and how that telemetry can be transformed
-into actionable detections.
+This project explores how adversary techniques generate security telemetry and how that telemetry can be transformed into actionable detections.
+
+Each investigation includes practical attack simulations, security event analysis, SPL queries, detection rules, and validation evidence.
 
 ## Objectives
 
@@ -21,7 +21,7 @@ into actionable detections.
 ## Lab Architecture
 
 | System | Role |
-| --- | --- |
+|---|---|
 | DC01 | Windows Server 2025 - Domain Controller |
 | CLIENT01 | Windows 11 - Domain-joined Endpoint |
 | KALI01 | Kali Linux - Attack Simulation |
@@ -31,35 +31,52 @@ into actionable detections.
 
 - Splunk Enterprise
 - Splunk Universal Forwarder
+- Splunk Search Processing Language (SPL)
 - Active Directory
 - Windows Security Event Logs
+- PowerShell
 - Kali Linux
-- Atomic Red Team (Planned)
+- Atomic Red Team
 - MITRE ATT&CK
 
 ## Detection Engineering Workflow
 
-Attack Simulation
-→ Telemetry Analysis
-→ Threat Hunting
-→ Detection Development
-→ Detection Validation
-→ Detection Tuning
-→ Documentation
+Attack Simulation → Telemetry Analysis → Threat Hunting → Detection Development → Detection Validation → Detection Tuning → Documentation
 
 ## Project Roadmap
 
 | ID | Project | MITRE ATT&CK | Status |
-| --- | --- | --- | --- |
-| 001 | Domain Account Discovery | T1087.002 | In Progress |
-| 002 | Password Spraying | T1110.003 | Planned |
+|---|---|---|---|
+| 001 | [Domain Account and Group Discovery](investigations/001-domain-account-discovery/) | T1087.002 / T1069.002 | Validated |
+| 002 | [Password Spraying](investigations/002-password-spraying/) | T1110.003 | Validated |
 | 003 | Suspicious PowerShell | T1059.001 | Planned |
 | 004 | Domain Group Modification | T1098.007 | Planned |
 | 005 | Detection Tuning | N/A | Planned |
 
+## Validated Detection Coverage
+
+| Detection | Data Source | Detection Method |
+|---|---|---|
+| Domain Account and Group Discovery | Windows Event ID 4688 | Process and command-line analysis |
+| Potential Password Spraying | Windows Event ID 4625 | Threshold-based correlation |
+
+## Technical Skills Demonstrated
+
+- Windows security telemetry analysis
+- Active Directory security investigations
+- Process and parent-child relationship analysis
+- Authentication failure analysis
+- SPL query development
+- Source-based event correlation
+- Threshold-based detection engineering
+- Scheduled SIEM alert configuration
+- MITRE ATT&CK mapping
+- Automated detection validation
+- Adversary simulation using Atomic Red Team
+
 ## Project Structure
 
-Each investigation will include:
+Each investigation includes:
 
 - Attack scenario and objectives
 - MITRE ATT&CK mapping
@@ -69,19 +86,22 @@ Each investigation will include:
 - Validation results
 - False positive considerations
 - Investigation findings
+- Supporting evidence
+
+## Detection Limitations
+
+Validated detections demonstrate successful alert generation under controlled laboratory conditions.
+
+Production readiness, broader technique coverage, false positive reduction, and detection tuning require further evaluation.
 
 ## Disclaimer
 
-All activities are conducted in an isolated, authorized
-laboratory environment for educational and defensive
-security purposes.
+All activities are conducted in an isolated, authorized laboratory environment for educational and defensive security purposes.
 
-No confidential customer data or production environment
-information is included in this repository.
+No confidential customer data or production environment information is included in this repository.
 
 ## Author
 
 Cyber Security Analyst | SOC Operations | Incident Response
 
-Focused on Detection Engineering, Threat Hunting,
-and continuous technical development.
+Focused on Detection Engineering, Threat Hunting, and continuous technical development.
