@@ -1,5 +1,7 @@
 # Investigation 003 — Suspicious PowerShell Execution
 
+![Manual PowerShell Execution](./evidence/PowerShell_ManualExecution.png)
+
 ## 1. Objective
 
 Detect suspicious PowerShell execution involving encoded commands, investigate the associated Windows telemetry, and implement a host-independent detection rule in Splunk.
