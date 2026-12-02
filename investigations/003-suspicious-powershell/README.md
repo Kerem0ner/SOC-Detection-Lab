@@ -1,6 +1,5 @@
 # Investigation 003 — Suspicious PowerShell Execution
 
-![Manual PowerShell Execution](./evidence/PowerShell_ManualExecution.png)
 
 ## 1. Objective
 
