@@ -49,7 +49,7 @@ Attack Simulation → Telemetry Analysis → Threat Hunting → Detection Develo
 |---|---|---|---|
 | 001 | [Domain Account and Group Discovery](investigations/001-domain-account-discovery/) | T1087.002 / T1069.002 | Validated |
 | 002 | [Password Spraying](investigations/002-password-spraying/) | T1110.003 | Validated |
-| 003 | Suspicious PowerShell | T1059.001 | Planned |
+| 003 | [Suspicious PowerShell Execution](investigations/003-suspicious-powershell/) | T1059.001 | Validated |
 | 004 | Domain Group Modification | T1098.007 | Planned |
 | 005 | Detection Tuning | N/A | Planned |
 
