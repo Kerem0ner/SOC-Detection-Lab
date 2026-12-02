@@ -52,7 +52,7 @@ A controlled username list was prepared to limit the scope of the simulation.
 
 The simulation was executed from CLIENT01 against the lab domain controller.
 
-![Atomic Test Execution](evidence/PwSprayingExecuting_Atom01.png)
+![Atomic Test Execution](evidence/PwSparyingExecuting_Atom01.png)
 
 The activity generated failed network authentication events on DC01.
 
