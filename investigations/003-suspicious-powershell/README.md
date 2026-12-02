@@ -28,7 +28,6 @@ index=main (EventCode=4103 OR EventCode=4104)
 
 PowerShell Script Block Logging (Event ID 4104) was confirmed on CLIENT01.
 
-![Telemetry Validation](evidence/EventCode4103_04.png)
 
 ## 4. Adversary Simulation
 
