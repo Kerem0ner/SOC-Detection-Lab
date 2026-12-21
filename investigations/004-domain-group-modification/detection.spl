@@ -1,0 +1,5 @@
+index=main sourcetype="WinEventLog:Security"
+EventCode=4728 Group_Name="Domain Admins"
+| rex field=_raw "Subject:\s+Security ID:\s+\S+\s+Account Name:\s+(?<actor>[^\r\n]+)"
+| rex field=_raw "Member:\s+Security ID:\s+\S+\s+Account Name:\s+CN=(?<target_account>[^,]+)"
+| table _time host EventCode actor target_account Group_Name Logon_ID
