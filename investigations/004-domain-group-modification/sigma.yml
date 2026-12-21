@@ -1,0 +1,21 @@
+title: Member Added to Domain Admins
+id: 73c8a7d4-2b16-4a9e-9c71-0f64d285e312
+status: experimental
+description: Detects additions to the Domain Admins global security group.
+date: 2026-12-21
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4728
+    TargetUserName: Domain Admins
+  condition: selection
+falsepositives:
+  - Authorized administrative changes
+  - Approved identity management workflows
+level: high
+tags:
+  - attack.persistence
+  - attack.privilege_escalation
+  - attack.t1098.007
