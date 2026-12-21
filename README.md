@@ -50,7 +50,7 @@ Attack Simulation → Telemetry Analysis → Threat Hunting → Detection Develo
 | 001 | [Domain Account and Group Discovery](investigations/001-domain-account-discovery/) | T1087.002 / T1069.002 | Validated |
 | 002 | [Password Spraying](investigations/002-password-spraying/) | T1110.003 | Validated |
 | 003 | [Suspicious PowerShell Execution](investigations/003-suspicious-powershell/) | T1059.001 | Validated |
-| 004 | Domain Group Modification | T1098.007 | Planned |
+| 004 | [Domain Group Modification](investigations/004-domain-group-modification/) | T1098.007 | Validated (historical replay) |
 | 005 | Detection Tuning | N/A | Planned |
 
 ## Validated Detection Coverage
@@ -59,6 +59,8 @@ Attack Simulation → Telemetry Analysis → Threat Hunting → Detection Develo
 |---|---|---|
 | Domain Account and Group Discovery | Windows Event ID 4688 | Process and command-line analysis |
 | Potential Password Spraying | Windows Event ID 4625 | Threshold-based correlation |
+| Potential Encoded PowerShell Execution | Windows Event ID 4688 | Encoded command parameter matching |
+| Privileged Domain Group Modification | Windows Event ID 4728 | Domain Admins membership addition (historical replay) |
 
 ## Technical Skills Demonstrated
 
