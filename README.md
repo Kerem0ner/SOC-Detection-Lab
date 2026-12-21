@@ -51,7 +51,14 @@ Attack Simulation → Telemetry Analysis → Threat Hunting → Detection Develo
 | 002 | [Password Spraying](investigations/002-password-spraying/) | T1110.003 | Validated |
 | 003 | [Suspicious PowerShell Execution](investigations/003-suspicious-powershell/) | T1059.001 | Validated |
 | 004 | [Domain Group Modification](investigations/004-domain-group-modification/) | T1098.007 | Validated (historical replay) |
-| 005 | Detection Tuning | N/A | Planned |
+| 005 | [Suspicious Kerberos Service Ticket Activity](investigations/005-suspicious-kerberos-activity/) | T1558.003 (related) | Planned |
+| 006 | [Kerberos Pre-Authentication Failures](investigations/006-kerberos-preauthentication-failures/) | T1110 (related) | Planned |
+| 007 | [Suspicious NTLM Authentication](investigations/007-suspicious-ntlm-authentication/) | Depends on behavior | Planned |
+| 008 | [Account Lockout Investigation](investigations/008-account-lockout-investigation/) | Depends on behavior | Planned |
+| 009 | [Windows Management Instrumentation](investigations/009-windows-management-instrumentation/) | T1047 | Planned |
+| 010 | [Scheduled Task Creation](investigations/010-scheduled-task-creation/) | T1053.005 | Planned |
+| 011 | [Windows Service Creation](investigations/011-windows-service-creation/) | T1543.003 | Planned |
+| 012 | [Detection Tuning](investigations/012-detection-tuning/) | N/A | Planned |
 
 ## Validated Detection Coverage
 
